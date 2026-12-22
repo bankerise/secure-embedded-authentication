@@ -12,7 +12,7 @@ SEA is on Maven Central. Make sure `mavenCentral()` is in your repositories
 ```kotlin
 // app/build.gradle.kts
 dependencies {
-    implementation("com.bankerise:sea-core-android:0.0.1")
+    implementation("com.bankerise:sea-core-android:0.0.2")
 }
 ```
 

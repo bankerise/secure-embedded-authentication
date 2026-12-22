@@ -37,7 +37,7 @@ tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach 
 // every React Native app already declares — no extra repository or
 // credentials needed on the consumer side. Published by
 // .github/workflows/sea-core-android.yml.
-val seaCoreAndroidVersion = "0.0.1"
+val seaCoreAndroidVersion = "0.0.2"
 
 dependencies {
     implementation("com.bankerise:sea-core-android:$seaCoreAndroidVersion")
