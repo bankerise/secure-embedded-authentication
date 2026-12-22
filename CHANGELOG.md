@@ -11,7 +11,9 @@ Each package is versioned independently: `SEACore` (iOS),
 
 - **React Native (`@bankerise/sea-react-native`)**: the Android module builds with
   AGP 9.2 (React Native 0.89), which refuses the deprecated `android {}` and
-  `kotlinOptions` build script DSL. React Native 0.86 (AGP 8.12) still builds.
+  `kotlinOptions` build script DSL. It compiles against the app's `compileSdkVersion`
+  when that is newer than 35, as React Native 0.89 requires. React Native 0.86 to
+  0.88 still build.
 
 ## 0.0.1 — first public release
 

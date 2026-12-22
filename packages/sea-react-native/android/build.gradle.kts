@@ -7,7 +7,8 @@ plugins {
 // The typed DSL: AGP 9.2 (React Native 0.89) refuses the deprecated `android {}` accessor, older AGPs accept both
 extensions.configure<com.android.build.api.dsl.LibraryExtension> {
     namespace = "com.bankerise.seareactnative"
-    compileSdk = 35
+    // The app's compileSdk when it is newer: the libraries of recent React Native versions refuse 35
+    compileSdk = maxOf(35, rootProject.findProperty("compileSdkVersion")?.toString()?.toIntOrNull() ?: 35)
 
     defaultConfig {
         minSdk = 24
