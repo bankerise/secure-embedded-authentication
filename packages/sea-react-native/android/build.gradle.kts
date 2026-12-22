@@ -4,7 +4,8 @@ plugins {
     id("com.facebook.react")
 }
 
-android {
+// The typed DSL: AGP 9.2 (React Native 0.89) refuses the deprecated `android {}` accessor, older AGPs accept both
+extensions.configure<com.android.build.api.dsl.LibraryExtension> {
     namespace = "com.bankerise.seareactnative"
     compileSdk = 35
 
@@ -24,10 +25,11 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
+}
 
-    kotlinOptions {
-        jvmTarget = "17"
-    }
+// Per-task compilerOptions (Kotlin 1.8+): `kotlinOptions` is an error with AGP 9.2
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    compilerOptions.jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
 }
 
 // sea-core-android is resolved from Maven Central (com.bankerise), which
