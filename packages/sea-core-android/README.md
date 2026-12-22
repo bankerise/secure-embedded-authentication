@@ -4,7 +4,7 @@ The Android SDK for SEA: a secure, native-feeling OAuth/OIDC login screen built
 on a hardened `WebView`.
 
 ```kotlin
-implementation("com.bankerise:sea-core-android:0.0.1")
+implementation("com.bankerise:sea-core-android:0.0.2")
 ```
 
 See the [Android guide](../../docs/android.md) for setup and usage. The Gradle

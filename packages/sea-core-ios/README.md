@@ -7,7 +7,7 @@ a hardened `WKWebView`.
 source 'https://cdn.cocoapods.org/'
 source 'https://github.com/bankerise/secure-embedded-authentication.git'
 
-pod 'SEACore', '~> 0.0.1'
+pod 'SEACore', '~> 0.0.2'
 ```
 
 See the [iOS guide](../../docs/ios.md) for setup and usage.

@@ -14,7 +14,7 @@ source 'https://cdn.cocoapods.org/'
 source 'https://github.com/bankerise/secure-embedded-authentication.git'
 
 target 'MyApp' do
-  pod 'SEACore', '~> 0.0.1'
+  pod 'SEACore', '~> 0.0.2'
 end
 ```
 
