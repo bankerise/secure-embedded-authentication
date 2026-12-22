@@ -8,7 +8,7 @@ on:
 jobs:
   validate-podspec:
     # CocoaPods and Ruby ship preinstalled on GitHub's macOS runners.
-    runs-on: macos-14
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
 
